@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html class="scroll-smooth">
+
+<head>
+    <title>Flip Play</title>
+    <link href="./output.css" rel="stylesheet">
+
+</head>
+
+<body>
+    <header>
+        <nav class="sticky z-50 bg-red-900 px-6 py-7 flex justify-between items-center">
+            <h1 class="text-white font-bold text-xl">Flip Play</h1>
+            <ul class="flex gap-4">
+                <li><a href="./search.html" class="text-white px-4">Search</a></li>
+                <li><a href="#anime" class="text-white px-4">Anime</a></li>
+                <li><a href="#manga" class="text-white px-4">Manga</a></li>
+                <li><a href="#drama" class="text-white px-4">Drama</a></li>
+                <li><a href="#donghua" class="text-white px-4">Donghua</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="py-20 bg-black-100 flex flex-col items-center text-center relative overflow-hidden">
+            <div class="w-96 h-90 rounded-full bg-blue-200 absolute -top-20 -left-20 opacity-90 blur-2xl -z-10"></div>
+            <h1 class="text-7xl font-bold font-arial mb-10 md:text-6xl">Flip Play</h1>
+            <p class="text-gray-600">Anime, Manga, Drama, Donghua</p>
+            <button class="bg-red-900 text-white px-4 py-2 rounded-lg hover:bg-red-800 mt-6">Start</button>
+        </section>
+    </main>
+    <section class="px-7 py-10 ">
+        <h2 class="text-2xl font-bold text-center mb-4">Our Services</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 relative overflow-hidden">
+            <div class="w-96 h-90 rounded-full left-80 top-40 bg-red-800 absolute blur-2xl -z-10 opacity-60 ">
+            </div>
+            <div id="anime" class="rounded-lg bg-gray-200 shadow-lg p-4">
+                <img src="https://static.crunchyroll.com/cr-acquisition/assets/img/start/hero/us-global/background-desktop.jpg"
+                    alt="Anime" class="rounded-lg mb-4 h-48 w-full object-cover">
+                <h3 id="nama" class="text-xl font-bold mb-2 text-center">Anime</h3>
+                <p id="deskripsi" class="text-gray-600 text-center deskripsi">Banyaakk animenya</p>
+            </div>
+            <div id="manga" class="bg-gray-200 rounded-lg shadow-lg p-4">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0lzCEghlQNVkvt6mOK27wi3DeKUocIJPnYI6BZKm-SJyGHj7GJ6ItZ6zX&s=10"
+                    alt="Anime" class="rounded-lg mb-4 h-48 w-full object-cover">
+                <h3 class="text-xl font-bold mb-2 text-center">Manga</h3>
+                <p class="text-gray-600 text-center deskripsi">Dasar Wibu hehhehehehehh</p>
+            </div>
+            <div id="drama" class="bg-gray-200 rounded-lg shadow-lg p-4">
+                <img src="https://cdnpro.eraspace.com/media/mageplaza/blog/post/a/p/aplikasi_nonton_drama_china_primary.jpg"
+                    alt="Anime" class="rounded-lg mb-4 h-48 w-full object-cover">
+                <h3 class="text-xl font-bold mb-2 text-center">Drama</h3>
+                <p class="text-gray-600 text-center deskripsi">drama cina, drama korea, drama jepang, drama indo, banyakk drama
+                    pokoknya kek hidup</p>
+            </div>
+            <div id="donghua" class="bg-gray-200 rounded-lg shadow-lg p-4">
+                <img src="https://layarhijau.com/wp-content/uploads/2025/11/hq720.jpg" alt="Anime"
+                    class="rounded-lg mb-4 h-48 w-full object-cover">
+                <h3 class="text-xl font-bold mb-2 text-center">Donghua</h3>
+                <p class="text-gray-600 text-center deskripsi">agak gimanaa gitu yahhh</p>
+            </div>
+        </div>
+    </section>
+    <section class="padding-4px px-7 py-16 grid grid-cols-1 md:grid-cols-3 gap-6 bg-red-800 rounded-lg">
+        <div class="flex flex-col ">
+            <h2 class="text-2xl font-bold text-left mb-4 -top-10 text-white">Contact Us</h2>
+            <h3 class="text-xl font-bold mb-2 text-left text-white">Email</h3>
+            <h3 class="text-xl font-bold mb-2 text-left text-white">Phone</h3>
+            <h3 class="text-xl font-bold mb-2 text-left text-white">Instagram</h3>
+            <h3 class="text-xl font-bold mb-2 text-left text-white">Twitter</h3>
+            <h3 class="text-xl font-bold mb-2 text-left text-white">Facebook</h3>
+        </div>
+        <div>
+            <h2 class="text-2xl font-bold text-left mb-4 -top-10 text-white">About Us</h2>
+            <p class="text-white">Flip Play adalah platform streaming yang menyediakan berbagai macam anime, manga,
+                drama, dan donghua.
+                Dengan Flip Play, Anda dapat menonton anime favorit Anda kapan saja dan di mana saja.</p>
+        </div>
+        <div>
+            <h2 class="text-2xl font-bold text-left mb-4 -top-10 text-white">Fasilitas</h2>
+            <p class="text-white">Flip Play menyediakan berbagai macam anime, manga, drama, dan donghua.
+                Dengan Flip Play, Anda dapat menonton anime favorit Anda kapan saja dan di mana saja.</p>
+        </div>
+    </section>
+    <footer class="bg-gray-800">
+        <p class="text-white text-center">Ini footer</p>
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between">
+            <p class="font-bold text-white">Copyright 2026</p>
+            <p class="font-bold text-white">Created By Me</p>
+
+        </div>
+    </footer>
+    <script src="./script.js"></script>
+</body>
+
+
+</html>

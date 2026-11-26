@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flip Play - Search</title>
+    <link href="./output.css" rel="stylesheet">
+</head>
+<body>
+    <div class="search-bar bg-red-900 px-6 py-8">
+        <span class="text-white text-2xl font-bold text-center mb-4">Search</span>
+        <input id="searchInput" class="text-white bg-red-900 placeholder:text-white" type="text" placeholder="Search for anime, manga, drama, or donghua...">
+        <button id="searchButton" class="bg-white text-red-900 px-4 py-2 rounded-lg hover:bg-gray-200">Search</button>
+    </div>
+    <section class="px-6 py-6">
+        <h2 class="text-2xl font-bold text-center mb-4">Aura-Based Discovery</h2>
+        <div class="flex flex-wrap justify-center gap-4 mb-4">
+            <button data-aura="energy" class="bg-red-900 text-white px-4 py-2 rounded-lg hover:bg-red-800">High Energy</button>
+            <button data-aura="melancholy" class="bg-red-900 text-white px-4 py-2 rounded-lg hover:bg-red-800">Melancholy</button>
+            <button data-aura="binge" class="bg-red-900 text-white px-4 py-2 rounded-lg hover:bg-red-800">Binge Mode</button>
+        </div>
+        <div id="statusMessage" class="text-center py-4"></div>
+    </section>
+    <div id="resultsContainer" class="grid grid-cols-1 md:grid-cols-3 gap-6 px-6 py-8">
+        <!-- Search results will be displayed here -->
+    </div>
+    <script src="./search.js"></script>
+</body>
+</html>
