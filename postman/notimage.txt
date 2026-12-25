@@ -1,0 +1,1 @@
+File ini bukan gambar, dipakai untuk menguji validasi upload.

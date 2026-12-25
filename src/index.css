@@ -1,0 +1,12 @@
+@import 'tailwindcss';
+
+body {
+    font-family: ui-sans-serif, system-ui, sans-serif;
+}
+
+.deskripsi {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+}
